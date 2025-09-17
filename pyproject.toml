@@ -1,0 +1,15 @@
+[project]
+name = "autogen-studio-ui"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "arxiv>=2.2.0",
+    "autogen-agentchat>=0.7.4",
+    "autogen-ext>=0.7.4",
+    "dotenv>=0.9.9",
+    "openai>=1.107.3",
+    "streamlit>=1.49.1",
+    "tiktoken>=0.11.0",
+]
